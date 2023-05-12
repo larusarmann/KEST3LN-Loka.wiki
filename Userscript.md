@@ -34,4 +34,4 @@ do
 ```
 
 
-![](https://github.com/larusarmann/KEST3LN-Loka/blob/master/userscript.png)
+![](https://github.com/larusarmann/KEST3LN-Loka/blob/main/assets/userscript.png)
