@@ -1,5 +1,4 @@
-`
-#!/usr/bin/bash
+`#!/usr/bin/bash
 input="/home/larusarmann/users.csv"
 declare -a name
 declare -a fname
@@ -30,7 +29,6 @@ do
                      -d "/home/${uname[$index]}" \
                      -s "/bin/bash" \
                      -p "$(echo "${pass[$index]}" | openssl passwd -1 -stdin)" "$uname[index]}"
-                done
-`
+                done`
 
 ![](https://github.com/larusarmann/KEST3LN-Loka/blob/master/userscript.png)
