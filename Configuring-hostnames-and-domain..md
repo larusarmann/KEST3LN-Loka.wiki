@@ -11,4 +11,4 @@ Síðan fór ég í /etc/hosts þar sem ég setti ip tölu og síðar domain naf
 # Breyta hostname/domain á client2
 skrifaði `hostnamectl set-hostname client2.ddp.is`
 
-![alt text](https://github.com/larusarmann/KEST3LN-Loka/blob/main/assets/Client2Preview.PNG)
+![alt text](https://github.com/larusarmann/KEST3LN-Loka/blob/main/assets/client2Preview.PNG)
