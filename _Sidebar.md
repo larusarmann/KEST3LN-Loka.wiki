@@ -3,7 +3,7 @@
 1. [Server Ip address](https://github.com/larusarmann/KEST3LN-Loka/wiki/Server-Ip-address)
 1. [Configuring Dhcp](https://github.com/larusarmann/KEST3LN-Loka/wiki/Configuring-Dhcp)
 1. [Configuring Dns](https://github.com/larusarmann/KEST3LN-Loka/wiki/Configuring-Dns)
-1. [Adding users with a script](https://github.com/larusarmann/KEST3LN-Loka/blob/master/auto-user-add.py)
+1. [Adding users with a script](https://github.com/larusarmann/KEST3LN-Loka/wiki/Userscript)
 1. [MySql database](https://github.com/larusarmann/KEST3LN-Loka/wiki/Sql-Database)
 1. [Weekly backups](https://github.com/larusarmann/KEST3LN-Loka/wiki/Weekly-backups)
 1. [Setting up NTP](https://github.com/larusarmann/KEST3LN-Loka/wiki/Configuring-NTP)
