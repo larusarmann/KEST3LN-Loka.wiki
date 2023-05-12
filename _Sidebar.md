@@ -8,3 +8,4 @@
 1. [Weekly backups](https://github.com/larusarmann/KEST3LN-Loka/wiki/Weekly-backups)
 1. [Setting up NTP](https://github.com/larusarmann/KEST3LN-Loka/wiki/Configuring-NTP)
 1. [Setting up syslog](https://github.com/larusarmann/KEST3LN-Loka/wiki/Syslog)
+1. [Ports](https://github.com/larusarmann/KEST3LN-Loka/wiki/ports)
