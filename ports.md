@@ -1,1 +1,1 @@
-![alt text](https://github.com/larusarmann/KEST3LN-Loka/blob/master/Nmap.PNG)
+![alt text](https://github.com/larusarmann/KEST3LN-Loka/blob/main/assets/Nmap.PNG)
