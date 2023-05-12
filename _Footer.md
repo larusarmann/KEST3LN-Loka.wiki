@@ -1,0 +1,1 @@
+[Myndirnar Allar og Kóði](https://github.com/larusarmann/KEST3LN-Loka/blob/main/assets)
