@@ -1,4 +1,4 @@
-### [Heima](https://github.com/larusarmann/KEST3LN-Loka/wiki)
+### [Home](https://github.com/larusarmann/KEST3LN-Loka/wiki)
 1. [Configuring Hostname and Domain](https://github.com/larusarmann/KEST3LN-Loka/wiki/Configuring-hostnames-and-domain.)
 1. [Server Ip address](https://github.com/larusarmann/KEST3LN-Loka/wiki/Server-Ip-address)
 1. [Configuring Dhcp](https://github.com/larusarmann/KEST3LN-Loka/wiki/Configuring-Dhcp)
